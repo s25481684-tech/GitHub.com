@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образовательные ресурсы РК</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 10px; /* Уменьшил отступы для мобильных */
+        }
+        .wrapper {
+            max-width: 800px; /* Максимальная ширина */
+            width: 95%; /* На маленьких экранах займет 95% места */
+            margin: 0 auto;
+            background: white;
+            padding: 15px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 1.5rem; /* Размер заголовка подстраивается */
+        }
+        img {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            display: block;
+            margin: 10px auto;
+            max-width: 100%; /* Чтобы картинка не вылезала за экран */
+            height: auto;
+        }
+        .main-img {
+            width: 100%;
+        }
+        .icon-img {
+            width: 150px; /* Чуть меньше для мобильных */
+            /* Убрал float, чтобы на телефонах текст не сминался сбоку */
+        }
+        .site-section {
+            text-align: center; /* Центрируем всё для удобства на телефоне */
+            margin-bottom: 30px;
+            padding: 15px 10px;
+            border-bottom: 1px solid #eee;
+        }
+        /* Сделали ссылку похожей на кнопку */
+        .btn {
+            display: inline-block;
+            background: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <h1>Образовательные ресурсы Казахстана</h1>
+    
+    <img src="main.jpg" alt="Образование в РК" class="main-img">
+    
+    <p style="text-align: center;">В этом проекте представлены полезные ресурсы для дистанционного обучения в Казахстане.</p>
+
+    <div class="site-section">
+        <h3>1. BilimLand</h3>
+        <img src="bilim.jpg" alt="Bilimland" class="icon-img">
+        <p>Крупнейшая платформа с видеоуроками и тестами по всем школьным предметам.</p>
+        <a href="https://bilimland.kz" class="btn" target="_blank">Перейти на BilimLand</a>
+    </div>
+
+    <div class="site-section">
+        <h3>2. Daryn Online</h3>
+        <img src="daryn.jpg" alt="Daryn Online" class="icon-img">
+        <p>Помогает готовиться к ЕНТ и олимпиадам. Очень полезно для старшеклассников.</p>
+        <a href="https://daryn.online" class="btn" target="_blank">Перейти на Daryn Online</a>
+    </div>
+
+    <div class="site-section">
+        <h3>3. Kundelik.kz</h3>
+        <img src="kundelik.jpg" alt="Kundelik" class="icon-img">
+        <p>Электронный журнал: оценки, расписание и домашние задания всегда под рукой.</p>
+        <a href="https://kundelik.kz" class="btn" target="_blank">Перейти в Кунделік</a>
+    </div>
+
+</div>
+
+</body>
+</html>
